@@ -25,13 +25,13 @@ A hands-on write-up of Cisco Networking Academy CyberOps lab 8.2.8. I work throu
 ## Progress
 
 - [x] Topology started and H3 terminal opened
-- [ ] H3 network configuration (IP, MAC, default gateway)
-- [ ] ARP cache cleared, Wireshark capture started
-- [ ] Ping to the default gateway, ICMP filter applied
-- [ ] Echo request and reply frames examined
-- [ ] Ping to the remote server (172.16.0.40) and comparison
+- [x] H3 network configuration (IP, MAC, default gateway)
+- [x] ARP cache checked, Wireshark capture started
+- [x] Ping to the default gateway, ICMP filter applied
+- [x] Echo request and reply frames examined
+- [x] Ping to the remote server (172.16.0.40) and comparison
 - [ ] Part 1 header-field analysis
-- [ ] Reflection and conclusion
+- [x] Analysis, reflection and conclusion
 
 ## Rebuilding the PDF
 
