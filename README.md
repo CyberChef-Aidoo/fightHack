@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>🛡️ fightHack</h1>
+<h1>🛡️ SOC ANALYST LABS</h1>
 
 <p><strong>My Cisco CyberOps Lab Journal</strong></p>
 
