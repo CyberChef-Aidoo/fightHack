@@ -1,93 +1,68 @@
 <div align="center">
 
-# 🛡️ Monthly Cybersecurity Tool.
+<h1>💻 SOC ANALYST LABS</h1>
 
-### One tool a month. Every month. Together.
+<p><strong>My Cisco CyberOps Lab Journal</strong></p>
 
-A team learning log where we pick, run, and document a new cybersecurity tool. One write-up at a time.
+<p>Hands-on labs · Personal notes · Cisco CyberOps only</p>
 
-![Tools Logged](https://img.shields.io/badge/tools%20logged-1-blue)
-![Contributors](https://img.shields.io/badge/contributors-open-brightgreen)
-![Status](https://img.shields.io/badge/status-active-success)
-![License](https://img.shields.io/badge/license-internal-lightgrey)
+<p>
+  <img
+    src="https://img.shields.io/badge/FOCUS-Cisco%20CyberOps-1677FF?style=for-the-badge"
+    alt="Focus: Cisco CyberOps"
+  />
+  <img
+    src="https://img.shields.io/badge/PROJECT-Personal-6C5CE7?style=for-the-badge"
+    alt="Personal project"
+  />
+  <a href="LICENSE">
+    <img
+      src="https://img.shields.io/github/license/CyberChef-Aidoo/fightHack?style=for-the-badge"
+      alt="License"
+    />
+  </a>
+</p>
 
 </div>
-
----
-
-## 📖 Table of Contents
-
-- [About](#-about)
-- [How It Works](#-how-it-works)
-- [Repository Structure](#-repository-structure)
-- [Tool Index](#-tool-index)
-- [Ground Rules](#-ground-rules)
-- [Contributing](#-contributing)
-- [License](#-license)
 
 ---
 
 ## 🎯 About
 
-This repository is a shared learning journal. Each day, a team member picks a new cybersecurity tool, spends time exploring it, and documents what they learned in a short, structured write-up. Over time this becomes a searchable reference library built entirely by the team, for the team.
+`fightHack` is my personal study log for hands-on Cisco CyberOps labs. I use it to record what I worked on, what I observed, and what I learned along the way.
 
-**Goals:**
+The scope is intentionally narrow: **Cisco CyberOps labs only.**
 
-| 🎯 | Goal |
-|----|------|
-| 🔧 | Build hands-on familiarity with tools across recon, scanning, exploitation, forensics, and defense |
-| 📚 | Create a lightweight, reusable knowledge base for future projects and interviews |
-| 🔥 | Hold each other accountable with a consistent daily/weekly cadence |
-| ✍️ | Practice clear, concise technical writing |
+## ✅ Completed labs
 
----
+| Lab | Focus | Write-up |
+| --- | --- | --- |
+| Nmap | Network scanning | [Read the lab notes](tools/scanning/nmap.md) |
 
-## ⚙️ How It Works
+## 🗺️ Repository map
 
-```
-   1. Pick a tool        →   Check the Tool Index — grab one that isn't covered yet
-   2. Run it safely       →   Own VM, container, or an authorized lab only
-   3. Write it up         →   Copy template.md into the right category folder
-   4. Open a PR            →   One teammate reviews before merge
-   5. Update the index     →   Add your row to the Tool Index table
-```
+| Location | Contents |
+| --- | --- |
+| [`tools/`](tools/) | Cisco CyberOps lab write-ups, organized by topic |
+| [`resources/links.md`](resources/links.md) | Supporting study references |
 
-📄 See [`tools/scanning/nmap.md`](./tools/scanning/nmap.md) for a filled-out example.
+## ✍️ About the notes
 
+These are personal study notes, written in my own words. They capture useful observations and takeaways from the labs; they aren’t a substitute for Cisco’s official course materials.
 
-## 📊 Tool Index
+## 🔐 Responsible lab use
 
-| # | Tool | Category | Author | Date |
-|---|------|----------|--------|------|
-| 01 | [Nmap](./tools/scanning/nmap.md) | 📡 Scanning | @example-handle | 2026-08-01 |
+- Lab activities are for Cisco-provided or otherwise authorized environments.
+- Don’t publish credentials, personal information, or sensitive network details.
 
-> _Add a new row here every time a write-up is merged._
+## ⚠️ Disclaimer
 
----
+This is an independent personal learning project. It is not official Cisco documentation and is not endorsed by Cisco. Cisco course materials and trademarks belong to their respective owners.
 
-## ⚠️ Ground Rules
+## 📄 License
 
-- 🚫 **Authorized targets only** — your own lab, intentionally vulnerable VMs (DVWA, Metasploitable), or platforms like HTB/TryHackMe. See [`resources/links.md`](./resources/links.md).
-- ✂️ Keep write-ups **concise** — skimmable in under 5 minutes.
-- 📎 Cite official docs and credible sources.
-- 🔒 No credentials, private IPs, or client-identifiable data in any write-up or screenshot.
+See [`LICENSE`](LICENSE) for license details.
 
 ---
 
-## 🤝 Contributing
-
-1. Fork or branch from `main`
-2. Add your write-up using [`template.md`](./template.md)
-3. Open a PR with a short summary of the tool
-4. Get one review before merging
-
----
-
-## 📜 License
-
-This repository is for the general public. 
-<div align="center">
-
-**Happy hacking, responsibly. 🐛🔐**
-
-</div>
+<p align="center"><em>Learning one CyberOps lab at a time.</em></p>
